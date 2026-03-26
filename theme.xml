@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+Theme: CAGATEMA ESD
+Author: DANIEL ARCADE / WD TECNOLOGICS © 2026
+-->
+<theme>
+  <formatVersion>7</formatVersion>
+  
+  	<include>./icons/menuicons.xml</include>
+	
+<!-- 
+ APARÊNCIA DO MENU NO TEMA 
+-->
+  <view name="menu">
+  
+        <menuText name="menutitle">
+             <fontPath>./fonts/tahomabd.ttf</fontPath> 
+            <fontSize>0.044</fontSize>
+            <color>969696</color>
+        </menuText>
+
+        <menuText name="menufooter">
+            <fontPath>./fonts/tahomabd.ttf</fontPath> 
+            <fontSize>0.02</fontSize>
+            <color>969696</color>
+        </menuText>
+
+        <menuText name="menutext">
+            <fontPath>./fonts/tahomabd.ttf</fontPath> 
+            <fontSize>0.035</fontSize>
+            <color>969696</color>
+            <separatorColor>363636FF</separatorColor>
+            <selectorColor>CCCCCC</selectorColor>
+            <selectorColorEnd>CCCCCC</selectorColorEnd>
+            <selectedColor>262626</selectedColor>
+        </menuText>
+
+        <menuTextSmall name="menutextsmall">
+             <forceUppercase>1</forceUppercase>
+			<fontPath>./fonts/tahomabd.ttf</fontPath>
+            <fontSize>0.025</fontSize>
+            <color>cccccc</color>
+        </menuTextSmall>
+
+        <menuBackground name="menubg">
+            <color>343434dd</color>
+            <cornerSize>42 42</cornerSize>
+            <path>./image/frame.png</path>
+        </menuBackground>
+  </view>
+  
+<!-- 
+ APARÊNCIA DO MENU SYSTEM
+-->
+  <view name="system">
+  
+    <image name="staticBackground">
+      <size>1 1</size>
+      <pos>0 0</pos>
+      <origin>0 0</origin>
+      <tile>false</tile>
+      <linearSmooth>true</linearSmooth>
+      <path>./image/moldura.png</path>
+      <zIndex>0</zIndex>
+    </image>
+	
+    <helpsystem name="help">
+      <origin>0 0</origin>
+      <pos>0.0220 0.95</pos>
+      <textColor>ff00ff</textColor>
+      <iconColor>ffffff</iconColor>
+      <visible>false</visible>
+    </helpsystem>
+   
+   <image name="logo">
+      <path>./art/${system.theme}.svg</path>
+ <!-- <verticalAlignment>bottom</verticalAlignment> -->
+      <zIndex>990</zIndex>
+   </image>
+		
+    <text name="logoText">
+      <fontPath>./fonts/tahomabd.ttf</fontPath>
+      <fontSize>0.092</fontSize>
+      <color>FFFFFFFF</color>
+    </text>
+
+<text name="clock">
+    <color>ffffff</color>
+    <fontPath>./fonts/tahomabd.ttf</fontPath>
+    <fontSize>0.039</fontSize>
+    <pos>0.5 0.03</pos> <!-- centro horizontal, perto do topo -->
+    <origin>0.5 0.5</origin> <!-- origem no centro -->
+    <size>0.25 0.06</size> <!-- largura suficiente e altura que não corta -->
+    <alignment>center</alignment>
+    <verticalAlignment>center</verticalAlignment>
+    <visible>false</visible>
+</text>
+	
+ <!-- 
+ROLETA DO SISTEMA DO MENU SYSTEM
+-->	
+
+    <carousel name="systemcarousel">
+       <origin>0 0</origin>
+       <pos>0 0</pos>
+       <size>1 1</size>
+       <color>00000000</color>
+       <type>horizontal</type>
+       <logoScale>2.0</logoScale>
+       <logoSize>0.25 0.16</logoSize>
+       <maxLogoCount>2</maxLogoCount>
+       <maxLogoCount ifSubset="system-view-style:centered-one-logo">1</maxLogoCount>
+ <!--  <scrollSound>./_inc/sounds/scroll.wav</scrollSound> -->
+       <defaultTransition>instant</defaultTransition>
+    </carousel>
+	
+ <!-- 
+QUANTIDADE DE JOGOS DO SISTEMA
+-->
+	<text name="systemInfo">
+      <pos>0 0.59</pos>
+      <size>1 0.25</size>
+      <backgroundColor>00000000</backgroundColor>
+      <color>ffffff</color>
+      <fontPath>./fonts/tahomabd.ttf</fontPath>
+      <fontSize>0.05</fontSize>
+    </text>	
+	
+  </view>
+  
+<!-- 
+APARÊNCIA DO TEMA 
+-->
+<view name="basic,detailed,video,image,logo">
+
+<!-- VIDEO DE FUNDO -->
+<video name="background" extra="true">
+    <path>./video/loop.mp4</path>
+    <pos>0.00 0.00</pos>
+    <size>0.9993 0.999</size>
+    <zIndex>1</zIndex>
+</video>
+
+<!-- SOMBRA ATRÁS DA LISTA -->
+<image name="background60" extra="true">
+    <path>./image/sombra transparente.png</path>
+    <pos>0.546 0.020</pos>
+    <size>0.439 0.961</size>
+    <zIndex>2</zIndex>
+</image>
+
+<!-- CAIXA DA LISTA -->
+<image name="background50" extra="true">
+    <path>./image/listbox.png</path>
+    <pos>0.540 0</pos>
+    <size>0.454 1</size>
+    <zIndex>3</zIndex>	
+</image>
+
+<!-- LISTA DE JOGOS -->
+<textlist name="gamelist">
+    <selectorColor>494949</selectorColor>
+    <selectorColorEnd>ff1a1a</selectorColorEnd>
+    <selectedColor>ffcc00</selectedColor>
+    <primaryColor>ffffff</primaryColor>
+    <secondaryColor>ffffff</secondaryColor>
+    <fontPath>./fonts/tahomabd.ttf</fontPath>
+    <fontSize>0.029</fontSize>
+    <pos>0.592 0.22</pos>
+    <size>0.37 0.64</size>
+    <alignment>left</alignment>
+    <horizontalMargin>0.01</horizontalMargin>
+    <origin>0 0</origin>
+    <lineSpacing>1.5</lineSpacing>
+  <!--  <selectorImagePath>./Box_purple.png</selectorImagePath>	-->
+    <selectorHeight>0.040</selectorHeight>
+    <selectorOffsetY>-0.01</selectorOffsetY>
+    <selectorHeight>0.038</selectorHeight>
+    <zIndex>4</zIndex>
+	   <storyboard>
+    <animation property="opacity" from="0" to="1" duration="150" autoReverse="true" repeat="forever"/>   
+</storyboard>
+
+</textlist>
+
+<!-- VIDEO MOEDA -->
+<!--<video name="background10" extra="true">
+    <path>./video/256 WD COIN1.flv</path>
+    <pos>0.360 0.710</pos>
+    <size>0.055 0.085</size>
+    <zIndex>100</zIndex>
+</video>-->
+
+<!-- VIDEO DO JOGO -->
+<video name="md_video">
+    <origin>0.5 0.5</origin>
+    <pos>0.25 0.5250</pos>
+    <size>0.341 0.345</size>
+    <delay>0</delay>
+    <showSnapshotNoVideo>true</showSnapshotNoVideo>
+    <zIndex>6</zIndex>
+</video>
+
+<!-- VIDEO DE FUNDO -->
+<video name="background49" extra="true">
+    <path>./video/static.mp4</path>
+    <origin>0.5 0.5</origin>
+    <pos>0.25 0.5250</pos>
+    <size>0.341 0.345</size>
+    <delay>0</delay>
+    <showSnapshotNoVideo>true</showSnapshotNoVideo>
+    <zIndex>5</zIndex>
+</video>
+
+<!-- MARQUEE -->
+<image name="background4" extra="true">
+    <path>./image/marquee.jpg</path>
+    <pos>0.078 0.0615</pos>
+    <size>0.344 0.133</size>
+    <zIndex>7</zIndex>
+</image>
+
+<image name="md_marquee">
+    <pos>0.250 0.126</pos>
+    <size>0.344 0.133</size>
+    <maxSize>0.335 0.120</maxSize>
+    <zIndex>8</zIndex>
+</image>
+
+<text name="md_display1" extra="true">
+	<text>${system.fullName}</text>
+	<pos>0.078 0.690</pos>
+	<size>0.344 0.133</size>
+	<maxSize>0.3 0.133</maxSize>
+	<alignment>center</alignment>
+	<fontPath>./fonts/LEDCalculator.ttf</fontPath>
+	<fontSize>0.04</fontSize>
+	<color>ff9900</color>
+	<zIndex>10</zIndex>
+</text>
+
+<!-- GABINETE -->
+<image name="background3" extra="true">
+    <path>./image/cab.png</path>
+    <pos>0.00 0.02</pos>
+    <size>0.52 0.99</size>
+    <zIndex>9</zIndex>
+</image>
+
+<text name="Countdown">
+	<fontPath>./fonts/tahomabd.ttf</fontPath>
+	<fontSize>0.040</fontSize>   <!-- tamanho original do texto branco -->
+	<color>ffcc00</color>        <!-- branco -->
+	<size>0.35 0.030</size>
+	<pos>0.595 0.845</pos>      <!-- posição padrão -->
+	<origin>0 0</origin>
+</text>		
+
+	<image name="background9" extra="true">
+       <path>./image/system.png</path>	
+         <pos>0.610 0.042</pos>
+         <size>0.320 0.165</size>      		 
+      </image>	
+	  
+        <image name="background5" extra="true">
+       <path>./image/normas.png</path>	
+         <pos>0.434 0.122</pos>
+         <size>0.148 0.640</size>   
+<!-- 		 <storyboard>
+        <animation property="scale" to="1.04" begin="600" autoreverse="true" duration="1400" repeat="forever" mode="easyIn"/>
+		<animation property="rotation" from= "-1" to="1" begin="600" autoreverse="true" duration="1400" repeat="forever" mode="easyIn"/>
+		</storyboard>	-->
+      </image>
+	  
+</view>
+<!--	Metadata, description, rating etc	-->      
+    
+
+
+
+   <view name="video,detailed">   
+      <text name="md_lbl_rating, md_lbl_releasedate, md_lbl_developer, md_lbl_publisher, md_lbl_genre, md_lbl_lastplayed, md_lbl_playcount, md_rating, md_developer, md_publisher, md_genre, md_playcount, md_lastplayed">
+         <pos>1 1</pos>
+      </text>
+      <text name="md_lbl_rating,md_lbl_releasedate, md_lbl_developer, md_lbl_publisher, md_lbl_genre, md_lbl_lastplayed, md_lbl_playcount,md_lbl_players,md_developer, md_publisher, md_genre, md_playcount, md_lastplayed,md_players,md_releasedate">
+         <color>ffffff</color>
+         <fontPath>./userdata/themes/CagatemaES/fonts/tahomabd.ttf</fontPath>
+         <fontSize>0.024</fontSize>
+      </text>
+      <text name="md_lbl_rating">
+         <pos>0.840 0.91</pos>
+         <size>0.127 0.05</size>
+         <color>ffffff</color>
+         <zIndex>5</zIndex>
+         <visible>false</visible>
+         <fontSize>0.020</fontSize>            
+      </text>
+      <rating name="md_rating">
+         <zIndex>5</zIndex>       
+         <pos>0.890 0.93</pos>
+         <size>0.17 0.03</size>
+         <filledPath>./userdata/themes/CagatemaES/image/star_filled.png</filledPath>
+         <unfilledPath>./userdata/themes/CagatemaES/image/star_empty.png</unfilledPath>
+      </rating> 
+      
+      <text name="md_lbl_players">
+         <pos>0.855 0.934</pos>
+         <size>0.147 0.05</size>
+         <zIndex>43</zIndex>
+         <fontSize>0.020</fontSize>
+	 <alignment>center</alignment>
+         <visible>false</visible>
+      </text>
+      <text name="md_players">
+         <pos>0.896 0.934</pos>
+         <size>0.147 0.05</size>
+         <zIndex>43</zIndex>
+         <color>ffcc00</color>
+         <fontSize>0.020</fontSize>
+         <alignment>center</alignment>
+         <visible>false</visible>
+      </text>
+      <text name="md_lbl_releasedate">
+         <pos>0.720 0.91</pos>
+         <size>0.147 0.05</size>
+         <zIndex>43</zIndex>
+         <fontSize>0.020</fontSize>
+		 <alignment>left</alignment> 		 
+      </text>
+      <datetime name="md_releasedate">
+         <pos>0.773 0.91</pos>
+         <size>0.147 0.05</size>
+         <zIndex>43</zIndex>
+         <color>ffcc00</color>
+         <fontSize>0.020</fontSize>
+		 <alignment>left</alignment> 		 
+      </datetime>
+      <text name="md_lbl_genre">
+         <pos>0.720 0.934</pos>
+         <size>0.147 0.05</size>
+         <zIndex>5</zIndex>
+         <fontSize>0.020</fontSize>
+		 <alignment>left</alignment> 		 
+      </text>
+      <text name="md_genre">
+         <pos>0.753 0.934</pos>
+         <size>0.147 0.05</size>
+         <color>ffcc00</color>         
+         <zIndex>5</zIndex>
+         <fontSize>0.020</fontSize>
+		 <alignment>left</alignment> 		 
+      </text>
+      <text name="md_lbl_developer">
+         <pos>1.3 0.92</pos>
+         <size>0.1 0.035</size>
+         <zIndex>5</zIndex>                   
+      </text>
+      <text name="md_developer">
+         <pos>1.39 0.92</pos>
+         <size>0.12 0.035</size>
+         <color>4fc107</color>         
+         <zIndex>5</zIndex>         
+      </text>
+      <text name="md_description">
+         <pos>0.553 0.92</pos>
+         <size>0.147 0.05</size>
+         <color>ffffff</color>
+         <fontSize>0.019</fontSize>		 
+         <alignment>left</alignment>   
+         <zIndex>5</zIndex>         
+      </text>
+   </view>
+</theme>
+
+<!--DANIEL ARCADE / WD TECNOLOGICS © 2026-->
